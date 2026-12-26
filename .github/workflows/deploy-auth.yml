@@ -2,13 +2,6 @@ name: Deploy Auth Worker
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main, master]
-    paths:
-      - 'worker/**'
-      - 'shared/auth-core.mjs'
-      - 'shared/auth-store.mjs'
-      - '.github/workflows/deploy-auth.yml'
 
 jobs:
   deploy-worker:
